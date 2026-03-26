@@ -1,0 +1,25 @@
+# AgroForecast Frontend
+
+This is the React-based user interface for the AgroForecast system. It provides an interactive dashboard to visualize crop price trends and machine learning forecasts.
+
+## 🚀 Key Features
+* **Predictive Dashboard:** Interactive UI for viewing real-time and forecasted crop data.
+* **Data Visualization:** Integrated **Chart.js** to render complex time-series data into readable graphs.
+* **API Integration:** Connects seamlessly with the Flask backend to fetch SARIMAX model predictions.
+* **Responsive Design:** Styled with CSS to ensure a clean data presentation.
+
+## 🛠️ Tech Stack
+* **Framework:** React.js
+* **Charts:** Chart.js / react-chartjs-2
+* **Styling:** CSS3
+* **Package Manager:** npm
+
+## ⚙️ Setup & Installation
+
+1. Ensure the Flask backend is running first.
+2. Install the required node modules:
+   ```bash
+   npm install
+3. Start the development server:
+   npm start
+4. Open http://localhost:3000 in your browser.
